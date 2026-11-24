@@ -10232,6 +10232,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21087624508",
       "year": 2026
+    },
+    {
+      "date": "2026-11-23",
+      "hour": 23,
+      "name": "Zwift - Renewal",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21101395470",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19483,6 +19492,15 @@
           "distance": 13995.9,
           "elevation_gain": 103.0,
           "moving_time": 2242.0
+        },
+        "2026-11-23": {
+          "activity_ids": [
+            "21101395470"
+          ],
+          "count": 1,
+          "distance": 5330.8,
+          "elevation_gain": 26.0,
+          "moving_time": 966.0
         }
       },
       "Walk": {
@@ -20385,7 +20403,7 @@
       }
     }
   },
-  "generated_at": "2026-11-22T20:56:09.650854+00:00",
+  "generated_at": "2026-11-24T02:00:14.680397+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",

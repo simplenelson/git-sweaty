@@ -14779,5 +14779,18 @@
     "start_date_local": "2026-11-22T10:41:00Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-23",
+    "distance": 5330.8,
+    "elevation_gain": 26.0,
+    "id": "21101395470",
+    "moving_time": 966.0,
+    "name": "Zwift - Renewal",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-23T23:45:01Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
