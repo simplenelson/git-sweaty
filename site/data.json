@@ -10277,6 +10277,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21146174812",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 11,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21157970057",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 12,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21158233755",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18853,6 +18871,15 @@
           "distance": 8051.0,
           "elevation_gain": 132.0,
           "moving_time": 3212.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21157970057"
+          ],
+          "count": 1,
+          "distance": 5154.4,
+          "elevation_gain": 107.0,
+          "moving_time": 2046.0
         }
       },
       "Swim": {
@@ -20459,6 +20486,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1505.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21158233755"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 967.0
         }
       },
       "Workout": {
@@ -20475,7 +20511,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:14:36.325371+00:00",
+  "generated_at": "2026-11-28T22:01:31.615683+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
