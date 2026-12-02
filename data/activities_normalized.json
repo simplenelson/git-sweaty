@@ -14883,5 +14883,18 @@
     "start_date_local": "2026-11-29T18:14:33Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 5085.6,
+    "elevation_gain": 0.0,
+    "id": "21192508647",
+    "moving_time": 2116.0,
+    "name": "Zwift - 30 min easy",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-01T18:06:13Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]

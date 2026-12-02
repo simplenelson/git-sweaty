@@ -10304,6 +10304,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21169785960",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 18,
+      "name": "Zwift - 30 min easy",
+      "subtype": "VirtualRun",
+      "type": "VirtualRun",
+      "url": "https://www.strava.com/activities/21192508647",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19602,6 +19611,17 @@
           "moving_time": 2730.0
         }
       },
+      "VirtualRun": {
+        "2026-12-01": {
+          "activity_ids": [
+            "21192508647"
+          ],
+          "count": 1,
+          "distance": 5085.6,
+          "elevation_gain": 0.0,
+          "moving_time": 2116.0
+        }
+      },
       "Walk": {
         "2026-01-13": {
           "activity_ids": [
@@ -20529,7 +20549,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T05:31:41.823377+00:00",
+  "generated_at": "2026-12-02T12:52:33.244099+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
@@ -20564,6 +20584,10 @@
       "accent": "#fee440",
       "label": "Virtual Ride"
     },
+    "VirtualRun": {
+      "accent": "#00bbf9",
+      "label": "Virtual Run"
+    },
     "Walk": {
       "accent": "#d6ff6b",
       "label": "Walk"
@@ -20585,6 +20609,7 @@
     "StandUpPaddling",
     "Swim",
     "VirtualRide",
+    "VirtualRun",
     "Walk",
     "WeightTraining",
     "Workout"
