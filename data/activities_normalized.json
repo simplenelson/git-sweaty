@@ -14896,5 +14896,31 @@
     "start_date_local": "2026-12-01T18:06:13Z",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21205042053",
+    "moving_time": 1272.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-02T09:54:57Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 6536.3,
+    "elevation_gain": 0.0,
+    "id": "21207948251",
+    "moving_time": 2839.0,
+    "name": "Zwift - That's Amore in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-02T22:08:16Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
