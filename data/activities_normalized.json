@@ -14922,5 +14922,44 @@
     "start_date_local": "2026-12-02T22:08:16Z",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21217715335",
+    "moving_time": 1454.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-03T10:37:51Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 6612.6,
+    "elevation_gain": 85.0,
+    "id": "21228616164",
+    "moving_time": 2644.0,
+    "name": "Zwift - Temple Trek Run in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-04T17:13:24Z",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21230115748",
+    "moving_time": 1223.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-04T12:46:57Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
