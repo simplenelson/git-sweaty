@@ -14961,5 +14961,18 @@
     "start_date_local": "2026-12-04T12:46:57Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 18365.3,
+    "elevation_gain": 212.0,
+    "id": "21240503845",
+    "moving_time": 3134.0,
+    "name": "Zwift - Pyramid of Pain (Power)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-05T16:27:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

@@ -10358,6 +10358,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21230115748",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 16,
+      "name": "Zwift - Pyramid of Pain (Power)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21240503845",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19654,6 +19663,15 @@
           "distance": 19130.8,
           "elevation_gain": 103.0,
           "moving_time": 2730.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21240503845"
+          ],
+          "count": 1,
+          "distance": 18365.3,
+          "elevation_gain": 212.0,
+          "moving_time": 3134.0
         }
       },
       "VirtualRun": {
@@ -20639,7 +20657,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:19:42.857979+00:00",
+  "generated_at": "2026-12-05T22:09:14.397882+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
