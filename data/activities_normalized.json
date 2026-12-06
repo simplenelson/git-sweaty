@@ -14974,5 +14974,18 @@
     "start_date_local": "2026-12-05T16:27:37Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 8302.0,
+    "elevation_gain": 0.0,
+    "id": "21253782336",
+    "moving_time": 3284.0,
+    "name": "Zwift - Chili Pepper in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-06T18:08:14Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
