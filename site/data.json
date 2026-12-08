@@ -10376,6 +10376,15 @@
       "type": "VirtualRun",
       "url": "https://www.strava.com/activities/21253782336",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 16,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21267322672",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20659,6 +20668,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1223.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21267322672"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1175.0
         }
       },
       "Workout": {
@@ -20675,7 +20693,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:15:35.191493+00:00",
+  "generated_at": "2026-12-08T03:59:42.206289+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
