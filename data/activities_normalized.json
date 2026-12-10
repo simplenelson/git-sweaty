@@ -15000,5 +15000,31 @@
     "start_date_local": "2026-12-07T16:11:08Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 11911.7,
+    "elevation_gain": 35.0,
+    "id": "21287305951",
+    "moving_time": 1506.0,
+    "name": "Zwift - Step By Step",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-09T15:58:26Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21292384128",
+    "moving_time": 1787.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-09T16:36:14Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
