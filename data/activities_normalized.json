@@ -15026,5 +15026,31 @@
     "start_date_local": "2026-12-09T16:36:14Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21298967858",
+    "moving_time": 1511.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-10T08:15:54Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 5082.5,
+    "elevation_gain": 3.0,
+    "id": "21299393680",
+    "moving_time": 2075.0,
+    "name": "Zwift - 5K Loop in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-10T16:49:20Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
