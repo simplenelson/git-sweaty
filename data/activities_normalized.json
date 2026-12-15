@@ -15078,5 +15078,18 @@
     "start_date_local": "2026-12-12T16:47:12Z",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 4125.1,
+    "elevation_gain": 42.0,
+    "id": "21344188453",
+    "moving_time": 1888.0,
+    "name": "Zwift - Volcano Circuit Run in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-14T16:38:19Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
