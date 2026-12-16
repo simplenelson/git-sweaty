@@ -15091,5 +15091,31 @@
     "start_date_local": "2026-12-14T16:38:19Z",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 4237.4,
+    "elevation_gain": 20.0,
+    "id": "21360740450",
+    "moving_time": 1789.0,
+    "name": "Zwift - Volcano Circuit CCW Run in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-15T23:53:16Z",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21361140871",
+    "moving_time": 2698.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T16:29:48Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

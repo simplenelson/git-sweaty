@@ -10448,6 +10448,24 @@
       "type": "VirtualRun",
       "url": "https://www.strava.com/activities/21344188453",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 23,
+      "name": "Zwift - Volcano Circuit CCW Run in Watopia",
+      "subtype": "VirtualRun",
+      "type": "VirtualRun",
+      "url": "https://www.strava.com/activities/21360740450",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 16,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21361140871",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19836,6 +19854,15 @@
           "distance": 4125.1,
           "elevation_gain": 42.0,
           "moving_time": 1888.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21360740450"
+          ],
+          "count": 1,
+          "distance": 4237.4,
+          "elevation_gain": 20.0,
+          "moving_time": 1789.0
         }
       },
       "Walk": {
@@ -20803,6 +20830,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1511.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21361140871"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2698.0
         }
       },
       "Workout": {
@@ -20819,7 +20855,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:50:53.752118+00:00",
+  "generated_at": "2026-12-16T07:17:09.069200+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
