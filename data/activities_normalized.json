@@ -15117,5 +15117,31 @@
     "start_date_local": "2026-12-15T16:29:48Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 20591.9,
+    "elevation_gain": 32.0,
+    "id": "21383532372",
+    "moving_time": 2710.0,
+    "name": "Zwift - Intervals icu: EA | Optional Bike",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T00:20:31Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 877.8,
+    "elevation_gain": 0.0,
+    "id": "21383586461",
+    "moving_time": 385.0,
+    "name": "Zwift - May Field in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-18T01:07:54Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]

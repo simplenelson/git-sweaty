@@ -10466,6 +10466,24 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21361140871",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 0,
+      "name": "Zwift - Intervals icu: EA | Optional Bike",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21383532372",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 1,
+      "name": "Zwift - May Field in Watopia",
+      "subtype": "VirtualRun",
+      "type": "VirtualRun",
+      "url": "https://www.strava.com/activities/21383586461",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19780,6 +19798,15 @@
           "distance": 11911.7,
           "elevation_gain": 35.0,
           "moving_time": 1506.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21383532372"
+          ],
+          "count": 1,
+          "distance": 20591.9,
+          "elevation_gain": 32.0,
+          "moving_time": 2710.0
         }
       },
       "VirtualRun": {
@@ -19863,6 +19890,15 @@
           "distance": 4237.4,
           "elevation_gain": 20.0,
           "moving_time": 1789.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21383586461"
+          ],
+          "count": 1,
+          "distance": 877.8,
+          "elevation_gain": 0.0,
+          "moving_time": 385.0
         }
       },
       "Walk": {
@@ -20855,7 +20891,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:31:11.280652+00:00",
+  "generated_at": "2026-12-18T19:30:02.744782+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
