@@ -15143,5 +15143,18 @@
     "start_date_local": "2026-12-18T01:07:54Z",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 6460.2,
+    "elevation_gain": 4.0,
+    "id": "21392518581",
+    "moving_time": 2527.0,
+    "name": "Zwift - Splash and Dash in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-18T21:55:16Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
