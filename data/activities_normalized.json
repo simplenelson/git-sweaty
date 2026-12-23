@@ -15169,5 +15169,18 @@
     "start_date_local": "2026-12-20T19:43:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 6081.8,
+    "elevation_gain": 60.0,
+    "id": "21436812318",
+    "moving_time": 2371.0,
+    "name": "Zwift - Breakthrough",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-22T21:04:45Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
