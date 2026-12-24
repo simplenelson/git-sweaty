@@ -15182,5 +15182,31 @@
     "start_date_local": "2026-12-22T21:04:45Z",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 5024.6,
+    "elevation_gain": 0.0,
+    "id": "21458098212",
+    "moving_time": 2194.0,
+    "name": "Zwift - Seafoam Scamper in Watopia",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-24T18:59:25Z",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21458219794",
+    "moving_time": 1135.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-24T11:39:34Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
