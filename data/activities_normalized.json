@@ -15247,5 +15247,18 @@
     "start_date_local": "2026-12-25T15:02:33Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 5988.3,
+    "elevation_gain": 0.0,
+    "id": "21489993213",
+    "moving_time": 2411.0,
+    "name": "Zwift - Up the Ladder",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-27T19:55:15Z",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
