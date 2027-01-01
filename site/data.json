@@ -10574,6 +10574,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21526140744",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 21,
+      "name": "Zwift - Castle Crit Run in Makuri Islands",
+      "subtype": "VirtualRun",
+      "type": "VirtualRun",
+      "url": "https://www.strava.com/activities/21539450334",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 14,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21539602483",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20044,6 +20062,15 @@
           "distance": 5988.3,
           "elevation_gain": 0.0,
           "moving_time": 2411.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21539450334"
+          ],
+          "count": 1,
+          "distance": 5023.3,
+          "elevation_gain": 0.0,
+          "moving_time": 2159.0
         }
       },
       "Walk": {
@@ -21047,6 +21074,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 962.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21539602483"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1011.0
         }
       },
       "Workout": {
@@ -21063,7 +21099,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:12:38.522429+00:00",
+  "generated_at": "2027-01-01T21:35:23.971077+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/131630246",
   "repo": "simplenelson/git-sweaty",
@@ -21136,6 +21172,7 @@
   "years": [
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }

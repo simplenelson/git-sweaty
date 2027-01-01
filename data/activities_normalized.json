@@ -15273,5 +15273,31 @@
     "start_date_local": "2026-12-30T10:59:42Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 5023.3,
+    "elevation_gain": 0.0,
+    "id": "21539450334",
+    "moving_time": 2159.0,
+    "name": "Zwift - Castle Crit Run in Makuri Islands",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "start_date_local": "2026-12-31T21:44:04Z",
+    "type": "VirtualRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21539602483",
+    "moving_time": 1011.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-31T14:25:10Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
